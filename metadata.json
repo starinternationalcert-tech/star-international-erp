@@ -1,0 +1,6 @@
+{
+  "name": "Star International Certification Services ERP",
+  "description": "Free-tier Business ERP for ISO certification, CRM, partners, applications, documents, quotations, finance, certificates, and operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
